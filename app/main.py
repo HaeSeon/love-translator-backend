@@ -140,10 +140,11 @@ app = FastAPI(
 )
 
 
-# CORS 설정: 로컬 개발용 프론트엔드 도메인을 허용합니다.
+# CORS 설정: 로컬 개발용 및 프로덕션 프론트엔드 도메인을 허용합니다.
 origins = [
     "http://localhost:5173",  # Vite 기본 포트
     "http://localhost:3000",  # CRA 등 다른 환경 대비
+    "https://love-translator-frontend.vercel.app",  # Vercel 배포 프론트엔드
 ]
 
 app.add_middleware(
